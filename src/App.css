@@ -1,0 +1,73 @@
+/* ==== Estilos globales ==== */
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #e51b1b;
+  color: #fff;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+h1, h2, h3 {
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+/* ==== Contenedor principal ==== */
+.contenedor {
+  width: 80%;
+  max-width: 900px;
+  margin: 40px auto;
+}
+
+/* ==== Tarjeta de juego ==== */
+.juegoCard {
+  background: #11440f;
+  border-radius: 10px;
+  padding: 20px;
+  margin-bottom: 20px;
+  transition: 0.3s;
+  border: 1px solid #444;
+}
+
+.juegoCard:hover {
+  transform: translateY(-3px);
+  border-color: #ffffff;
+}
+
+/* ==== Título del juego ==== */
+.juegoTitulo {
+  font-size: 1.6rem;
+  color: #ffffff;
+}
+
+/* ==== Enlace de la página oficial ==== */
+.juegoLink {
+  display: inline-block;
+  margin-top: 8px;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 1.1rem;
+}
+
+.juegoLink:hover {
+  color: #66d8ff;
+  text-decoration: underline;
+}
+
+/* ==== Lista ==== */
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  margin-bottom: 15px;
+}
+
+.juegoImg {
+  width: 100%;
+  max-height: 200px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}

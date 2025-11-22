@@ -1,0 +1,42 @@
+.detalle {
+  padding: 20px;
+  text-align: center;
+}
+
+.detalleImg {
+  width: 300px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+}
+
+.estrellas {
+  font-size: 40px;
+  cursor: pointer;
+  margin-bottom: 10px;
+}
+
+.estrella {
+  color: #999;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.estrella.activa {
+  color: gold;
+}
+
+.btnEnviar {
+  background-color: #1d3e20;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  margin-top: 10px;
+  cursor: pointer;
+}
+
+.listaComentarios {
+  list-style: none;
+  padding: 0;
+  font-size: 22px;
+}
